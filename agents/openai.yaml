@@ -1,0 +1,7 @@
+interface:
+  display_name: "Arabic RTL SwiftUI"
+  short_description: "يبني ويصحح واجهات SwiftUI العربية RTL"
+  default_prompt: "Use $arabic-rtl-swiftui to review an Arabic SwiftUI screen and fix RTL alignment, row composition, and navigation direction."
+
+policy:
+  allow_implicit_invocation: true
