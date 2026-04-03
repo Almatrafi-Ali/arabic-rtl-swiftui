@@ -1,6 +1,6 @@
-# مهارة `arabic-rtl-swiftui`
+# مهارة `arabic-rtl-ios`
 
-مهارة مخصصة لتحسين وبناء واجهات SwiftUI عربية تعمل بشكل `RTL` صحيح فعلاً، وليس مجرد ترجمة نصوص.
+مهارة مخصصة لتحسين وبناء واجهات iOS عربية تعمل بشكل `RTL` صحيح فعلاً، وليس مجرد ترجمة نصوص.
 
 هذه المهارة مفيدة عندما تكون الشاشة عربية لكن:
 
@@ -17,7 +17,7 @@
 - تثبيت محاذاة النصوص العربية بالطريقة الصحيحة
 - ضبط تكوين الصفوف العربية بحيث يكون النص في الجهة الصحيحة والعنصر الثانوي في الجهة المقابلة
 - مراجعة الأسهم واتجاهات التنقل
-- إجراء فحص بصري عملي لشاشات SwiftUI العربية بعد التنفيذ
+- إجراء فحص بصري عملي لشاشات iOS العربية بعد التنفيذ
 
 ## الفكرة الأساسية
 
@@ -36,7 +36,7 @@
 
 استخدمها عندما تكون لديك:
 
-- شاشة SwiftUI عربية بالكامل أو بالعربية غالبًا
+- شاشة iOS عربية بالكامل أو بالعربية غالبًا
 - بطاقات عربية تحتاج محاذاة صحيحة
 - صفوف فيها نص وعناصر مثل `Stepper` أو شارات أو أسهم
 - مشاكل في اتجاه السهم الخلفي أو `disclosure`
@@ -45,7 +45,7 @@
 ## مثال استخدام
 
 ```text
-Use $arabic-rtl-swiftui to review this Arabic SwiftUI screen and fix RTL alignment, row composition, and arrow direction.
+Use $arabic-rtl-ios to review this Arabic iOS screen and fix RTL alignment, row composition, and arrow direction.
 ```
 
 ## محتويات المستودع
@@ -59,17 +59,17 @@ Use $arabic-rtl-swiftui to review this Arabic SwiftUI screen and fix RTL alignme
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -R arabic-rtl-swiftui ~/.codex/skills/
+cp -R arabic-rtl-ios ~/.codex/skills/
 ```
 
 أو انسخه مباشرة باسم:
 
 ```bash
-~/.codex/skills/arabic-rtl-swiftui
+~/.codex/skills/arabic-rtl-ios
 ```
 
 ## ملاحظات
 
-- هذه المهارة موجهة لواجهات SwiftUI و iOS
+- هذه المهارة موجهة لواجهات iOS العربية
 - تركيزها الأساسي على التجربة العربية `RTL`
 - لا تفترض أن تشغيل `RTL` وحده يعني أن الشاشة صحيحة بصريًا

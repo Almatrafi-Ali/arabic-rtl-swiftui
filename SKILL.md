@@ -1,17 +1,17 @@
 ---
-name: arabic-rtl-swiftui
-description: Use when building or fixing Arabic-first SwiftUI/iOS interfaces, especially when Arabic text appears visually left-aligned, rows are composed incorrectly in RTL, arrows point the wrong way, or controls and labels sit on the wrong sides of the screen.
+name: arabic-rtl-ios
+description: Use when building or fixing Arabic-first iOS interfaces, especially when Arabic text appears visually left-aligned, rows are composed incorrectly in RTL, arrows point the wrong way, or controls and labels sit on the wrong sides of the screen.
 ---
 
-# Arabic RTL SwiftUI
+# Arabic RTL iOS
 
-Use this skill for Arabic SwiftUI screens that should feel natively RTL, not just translated.
+Use this skill for Arabic iOS screens that should feel natively RTL, not just translated.
 
 ## When To Use
 
 Use this skill when:
 
-- A SwiftUI screen is primarily Arabic
+- An iOS screen is primarily Arabic
 - The app or screen uses RTL layout
 - Arabic titles, subtitles, card copy, or row text look visually left-aligned
 - Steppers, chevrons, timers, metrics, or status chips appear on the wrong side
